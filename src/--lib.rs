@@ -6,6 +6,7 @@ mod test_helper;
 
 pub mod config;
 pub mod error;
+pub mod db;
 
 mod traits;
 pub use crate::traits::*;
